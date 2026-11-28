@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An adaptive color vision screening test for iPhone. Measure your hue discrimination along the protan, deutan and tritan axes, and track your results over time. Free, private, no account required.">
+  <meta name="keywords" content="color vision test, color blindness test, adaptive color test, hue discrimination, protan, deutan, tritan, color vision screening, iOS app, SwiftUI">
+  <meta name="author" content="Qi Machine LLC">
+  <meta property="og:title" content="Adaptive Color Vision Test | Qi Machine">
+  <meta property="og:description" content="An adaptive color vision screening test for iPhone. Measure hue discrimination along three color axes and track your results over time.">
+  <meta property="og:image" content="https://qimachine.com/images/qi-machine-logo-icon-text-subtitle-horizontal-low-resolution.png">
+  <meta property="og:url" content="https://qimachine.com/projects/adaptive-color-vision-test.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Adaptive Color Vision Test | Qi Machine">
+  <meta name="twitter:description" content="An adaptive color vision screening test for iPhone. Measure hue discrimination along three color axes and track your results over time.">
+  <meta name="twitter:image" content="https://qimachine.com/images/qi-machine-logo-icon-text-subtitle-horizontal-low-resolution.png">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#181614">
+  <title>Adaptive Color Vision Test | Qi Machine</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-content">
+      <a href="../index.html" class="logo-link">
+        <img src="../images/qi-machine-logo-icon-text-subtitle-horizontal-low-resolution.png" alt="Qi Machine" class="logo">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact" class="nav-cta">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="project-detail-hero">
+    <a href="./index.html" class="project-detail-back">&larr; All projects</a>
+    <div class="project-detail-type type-app">App &mdash; iOS</div>
+    <h1>Adaptive Color Vision Test</h1>
+    <p class="project-detail-subtitle">An adaptive color vision screening test that measures how well you tell hues apart along the protan, deutan and tritan axes &mdash; with results you can track over time.</p>
+    <div class="project-detail-tags">
+      <span class="tag">SwiftUI</span>
+      <span class="tag">Core Data</span>
+      <span class="tag">Swift Charts</span>
+      <span class="tag">MVVM</span>
+    </div>
+  </div>
+
+  <div class="project-screenshots">
+    <img src="../images/adaptive-color-vision-test/1.png" alt="Adaptive Color Vision Test - Test Screen" class="screenshot screenshot-main">
+    <img src="../images/adaptive-color-vision-test/2.png" alt="Adaptive Color Vision Test - Results" class="screenshot screenshot-secondary">
+  </div>
+
+  <div class="project-detail-body">
+    <div class="project-detail-content">
+
+      <h2>Project Overview</h2>
+      <p>Adaptive Color Vision Test is a short, private color vision screening test for iPhone. Instead of a fixed set of plates, the test adapts to your answers in real time, homing in on the smallest color difference you can detect along each of three color axes.</p>
+      <p>The app pairs the test with a simple results history, so you can review past tests, add your own notes about conditions such as lighting or tiredness, and see how your thresholds change over time.</p>
+
+      <h2>How the Test Works</h2>
+      <ul>
+        <li><strong>Find the gap</strong> - A ring made of colored dots is hidden in a field of dots with randomly varying brightness. Tap the arrow pointing toward the gap in the ring, or tap the center button if you can't see it</li>
+        <li><strong>Adaptive staircase</strong> - The color difference shrinks after correct answers and grows after misses, converging on your personal threshold</li>
+        <li><strong>Three confusion axes</strong> - Protan (red), deutan (green) and tritan (blue-yellow) are tested in an interleaved sequence</li>
+        <li><strong>About three minutes</strong> - Each axis stops as soon as its threshold has settled</li>
+      </ul>
+
+      <h2>Core Features</h2>
+      <ul>
+        <li>Classification of normal, protan, deutan or tritan patterns, plus a 0&ndash;100 severity score</li>
+        <li>Measured hue-discrimination threshold for each of the three axes</li>
+        <li>Results history with date, time of day, screen brightness and test duration</li>
+        <li>Trend chart showing how your thresholds change from test to test</li>
+        <li>Editable notes on every result</li>
+        <li>Screen brightness set to maximum during the test and restored afterward</li>
+        <li>Works completely offline - no account required, no ads</li>
+        <li>Dark mode and Dynamic Type support</li>
+      </ul>
+
+      <h2>Designed for Color Vision</h2>
+      <p>An app about color vision shouldn't rely on color alone. Result types are shown with distinct shapes and text labels as well as color, the interface chrome stays neutral so it doesn't compete with the test stimuli, and the palette used for results is chosen to stay distinguishable across common types of color vision deficiency.</p>
+
+      <h2>Technical Implementation</h2>
+      <ul>
+        <li><strong>iOS:</strong> SwiftUI, targeting iOS 18</li>
+        <li><strong>Color science:</strong> Stimuli defined in CIE 1976 u&prime;v&prime; chromaticity along protan, deutan and tritan confusion lines, then converted to sRGB</li>
+        <li><strong>Test engine:</strong> Interleaved 2-down/1-up adaptive staircases with a four-direction Landolt C task and per-dot luminance noise</li>
+        <li><strong>Persistence:</strong> Core Data, stored on-device only</li>
+        <li><strong>Charts:</strong> Swift Charts with a log-scaled threshold axis</li>
+        <li><strong>Architecture:</strong> MVVM with a single shared view model</li>
+        <li><strong>Privacy:</strong> No data collection, no accounts, no network access</li>
+      </ul>
+
+      <h2>Important</h2>
+      <p>Adaptive Color Vision Test is a screening tool, not a medical device, and it does not provide a diagnosis. Results can be affected by your display, room lighting and device settings such as True Tone, Night Shift and color filters. If you are concerned about your color vision, please see an eye care professional.</p>
+
+    </div>
+
+    <aside class="project-detail-sidebar">
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Type</div>
+        <div class="sidebar-card-value">Personal App</div>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Platforms</div>
+        <div class="sidebar-stack">
+          <div class="stack-item">iOS</div>
+        </div>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Tech Stack</div>
+        <div class="sidebar-stack">
+          <div class="stack-item">SwiftUI</div>
+          <div class="stack-item">Core Data</div>
+          <div class="stack-item">Swift Charts</div>
+          <div class="stack-item">MVVM</div>
+        </div>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Download</div>
+        <div class="app-store-badges">
+          <a href="https://apps.apple.com/us/app/adaptive-color-vision-test/id6840195984" target="_blank">
+            <img src="../images/logos/download-app-store.png" alt="Download on the App Store" class="app-badge">
+          </a>
+          <!-- Google Play badge hidden: iOS only
+          <a href="#" target="_blank">
+            <img src="../images/logos/get-google-play.png" alt="Get it on Google Play" class="app-badge">
+          </a>
+          -->
+        </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <img src="../images/qi-machine-logo-icon-text-horizontal-low-resolution.png" alt="Qi Machine LLC" class="footer-logo">
+      <p class="footer-text">&copy; 2026 Qi Machine LLC. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="mailto:rob@qimachine.com">Email</a>
+        <a href="tel:+17814607916">Phone</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
