@@ -16,7 +16,7 @@
   <meta name="twitter:description" content="A fast, SEO-optimized website for a weekly country swing dance night in Portland, Maine.">
   <meta name="twitter:image" content="https://qimachine.com/images/qi-machine-logo-icon-text-subtitle-horizontal-low-resolution.png">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#143F48">
+  <meta name="theme-color" content="#ffffff">
   <title>Rodeo Swing Maine Website | Qi Machine</title>
   <link rel="icon" type="image/x-icon" href="../favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
@@ -25,29 +25,23 @@
   <link rel="manifest" href="../site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../home.css">
 </head>
 <body>
 
-  <nav class="navbar">
-    <div class="navbar-content">
-      <a href="../index.html" class="logo-link">
-        <img src="../images/qi-machine-logo-icon-text-subtitle-horizontal-low-resolution.png" alt="Qi Machine" class="logo">
-      </a>
-      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
-        <span></span><span></span><span></span>
-      </button>
-      <div class="nav-links" id="navLinks">
-        <a href="../index.html#work">Work</a>
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#contact" class="nav-cta">Contact</a>
-      </div>
-    </div>
-  </nav>
+  <div class="wrap">
+
+  <header class="top">
+    <a href="../index.html" class="brand"><img src="../images/qi-machine-logo-icon-text-subtitle-horizontal-low-resolution.png" alt="Qi Machine"></a>
+    <nav>
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
 
   <div class="project-detail-hero">
-    <a href="./index.html" class="project-detail-back">&larr; All projects</a>
+    <a href="../index.html#work" class="project-detail-back">&larr; All projects</a>
     <div class="project-detail-type type-client">Website</div>
     <h1>Rodeo Swing Maine</h1>
     <p class="project-detail-subtitle">A fast, welcoming website for a weekly country swing dance night in Portland, Maine &mdash; built to turn local searches into people on the dance floor.</p>
@@ -127,7 +121,7 @@
       <div class="sidebar-card">
         <div class="sidebar-card-label">Live Site</div>
         <div class="sidebar-card-value">
-          <a href="https://www.rodeoswing.com" target="_blank" rel="noopener" style="color: var(--orange);">rodeoswing.com &rarr;</a>
+          <a href="https://www.rodeoswing.com" target="_blank" rel="noopener">rodeoswing.com &rarr;</a>
         </div>
       </div>
 
@@ -135,15 +129,12 @@
   </div>
 
   <footer>
-    <div class="footer-inner">
-      <img src="../images/qi-machine-logo-icon-text-horizontal-low-resolution.png" alt="Qi Machine LLC" class="footer-logo">
-      <p class="footer-text">&copy; 2026 Qi Machine LLC. All rights reserved.</p>
-      <div class="footer-links">
-        <a href="mailto:rob@qimachine.com">Email</a>
-        <a href="tel:+17814607916">Phone</a>
-      </div>
-    </div>
+    <p><a href="mailto:rob@qimachine.com">rob@qimachine.com</a> &middot; Portland, Maine. Available worldwide via Zoom.</p>
+    <p><a href="https://apps.apple.com/us/developer/qi-machine-llc/id1249045808" target="_blank" rel="noopener">App Store</a> &middot; <a href="https://play.google.com/store/apps/developer?id=Qi+Machine+LLC" target="_blank" rel="noopener">Google Play</a></p>
+    <p>&copy; 2026 Qi Machine LLC</p>
   </footer>
+
+  </div>
 
   <script src="../script.js"></script>
 </body>
