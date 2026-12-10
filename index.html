@@ -12,7 +12,7 @@
   <meta name="robots" content="index, follow">
   <meta name="language" content="English">
   <meta name="revisit-after" content="7 days">
-  <meta name="theme-color" content="#181614">
+  <meta name="theme-color" content="#ffffff">
 
   <meta property="og:title" content="Qi Machine - Software Development & AI Consulting">
   <meta property="og:description" content="Complex software products and honest AI guidance. Based in Portland, Maine.">
@@ -33,294 +33,184 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
 
-  <!-- NAV -->
-  <nav class="navbar">
-    <div class="navbar-content">
-      <a href="/" class="logo-link">
-        <img src="./images/qi-machine-logo-icon-text-subtitle-horizontal-low-resolution.png" alt="Qi Machine" class="logo">
-      </a>
-      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
-        <span></span><span></span><span></span>
-      </button>
-      <div class="nav-links" id="navLinks">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#contact" class="nav-cta">Contact</a>
-      </div>
-    </div>
-  </nav>
+  <div class="wrap">
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-left">
-      <span class="hero-label">Qi Machine LLC - Portland, Maine</span>
-      <h1>Software that<br><em>actually ships.</em></h1>
-      <p class="hero-body">
-        I build complex software products - mobile apps, web systems, AI integrations -
-        and help businesses understand what emerging technology can realistically do for them.
-        Ten-plus years in. No fluff.
-      </p>
-      <div class="hero-actions">
-        <a href="#contact" class="btn btn-primary">Start a conversation</a>
-        <a href="#work" class="btn btn-outline">See the work</a>
-      </div>
-    </div>
-    <div class="hero-right">
-      <div class="hero-card">
-        <div class="hero-card-row">
-          <span class="hero-card-dot dot-green"></span>
-          <span class="hero-card-status">Available for new projects</span>
-        </div>
-        <ul class="hero-card-list">
-          <li>iOS &amp; Android apps</li>
-          <li>Web &amp; enterprise systems</li>
-          <li>AI integration &amp; automation</li>
-          <li>Technical consulting</li>
-        </ul>
-        <div class="hero-card-footer">
-          <span>Portland, Maine</span>
-          <span>Worldwide via Zoom</span>
-        </div>
-      </div>
+  <header class="top">
+    <a href="/" class="brand"><img src="./images/qi-machine-logo-icon-text-subtitle-horizontal-low-resolution.png" alt="Qi Machine"></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="intro" id="about">
+    <h1>Robert Brennan</h1>
+    <p class="role">Software developer &middot; Founder, Qi Machine LLC &middot; Portland, Maine</p>
+    <p>For more than ten years I've built software across mobile, web and enterprise systems, for startups, small businesses and larger organizations. I also publish my own apps.</p>
+    <p><strong>I can do the work for you, or teach you to do it yourself.</strong></p>
+    <ul class="services">
+      <li>
+        <h2>Mobile app development</h2>
+        <p>iOS and Android apps, whether it's a project I build for you or a partnership we take on together.</p>
+      </li>
+      <li>
+        <h2>Small business web presence</h2>
+        <p>Websites, online stores, social media pages, Google Business listings, search engine optimization (SEO) and answer engine optimization (AEO).</p>
+      </li>
+      <li>
+        <h2>AI automation</h2>
+        <p>If it's a process, it can be automated. Hand off the repetitive, time-consuming work in your business and save time and money.</p>
+      </li>
+    </ul>
+    <div class="actions">
+      <a href="#contact" class="button">Discuss a project</a>
+      <a href="#work">See the work</a>
     </div>
   </section>
 
-  <!-- ABOUT STRIP -->
-  <section class="about-strip" id="about">
-    <div class="about-strip-inner">
-      <div class="about-strip-left">
-        <div class="about-strip-label">About</div>
-        <div class="about-who">
-          <div class="about-who-name">Robert Brennan</div>
-          <div class="about-who-title">Founder, Qi Machine LLC</div>
-          <div class="about-who-years">10+ years</div>
-        </div>
-      </div>
-      <div class="about-strip-text">
-        <p>
-          I've spent over a decade building software across mobile, web, and enterprise -
-          working with startups, small businesses, and larger organizations that need
-          a senior technical partner, not a vendor.
-        </p>
-        <p>
-          My work divides into two areas: <strong>products I build and publish myself</strong> (the apps
-          in my portfolio are mine - I design, build, and maintain them), and <strong>contract
-          engagements</strong> where I embed with a client to build something specific.
-          Same skills, same attention to detail, different context.
-        </p>
-        <p>
-          AI is changing what's possible in software right now. I can build AI-powered systems
-          for your business, or give you a straight assessment of what's actually useful versus
-          what's hype.
-        </p>
-      </div>
+  <ul class="badges" aria-label="Highlights">
+    <li><strong>10+</strong><span>Years building software</span></li>
+    <li><strong>50,000+</strong><span>App downloads</span></li>
+    <li><strong>iOS &amp; Android</strong><span><a href="https://apps.apple.com/us/developer/qi-machine-llc/id1249045808" target="_blank" rel="noopener">App Store</a> &middot; <a href="https://play.google.com/store/apps/developer?id=Qi+Machine+LLC" target="_blank" rel="noopener">Google Play</a></span></li>
+    <li><strong>AI</strong><span>Integration &amp; consulting</span></li>
+  </ul>
+
+  <dl class="skills">
+    <div><dt>Mobile</dt><dd>SwiftUI, Kotlin, React Native</dd></div>
+    <div><dt>Web</dt><dd>HTML/CSS/JS, PHP, WordPress</dd></div>
+    <div><dt>AI &amp; automation</dt><dd>Claude, OpenAI, n8n</dd></div>
+    <div><dt>Cloud</dt><dd>AWS Lambda, serverless, REST</dd></div>
+  </dl>
+
+  <main id="work">
+
+    <section class="group">
+      <h2>AI and automation</h2>
+      <ul>
+        <li class="project">
+          <a href="./projects/invoice-automation.html">Invoice Processing Automation</a>
+          <p>AI pipeline for a property management firm. 95% less processing time.</p>
+          <span>Client</span>
+        </li>
+        <li class="project">
+          <a href="./projects/ai-image-classifier.html">AI Image Classification</a>
+          <p>Serverless pipeline for a tech startup. 90%+ less manual review.</p>
+          <span>Client</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="group">
+      <h2>Web</h2>
+      <ul>
+        <li class="project">
+          <a href="./projects/rodeoswingmaine.html">Rodeo Swing Maine</a>
+          <p>Site for a weekly dance night, with local SEO and structured data.</p>
+          <span>Website</span>
+        </li>
+        <li class="project">
+          <a href="./projects/accessibility-menu-pro.html">Accessibility Menu Pro</a>
+          <p>Plugin that makes WordPress menus ADA AA-compliant.</p>
+          <span>WordPress</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="group">
+      <h2>Mobile apps</h2>
+      <ul>
+        <li class="project">
+          <a href="./projects/wrongly.html">Wrongly</a>
+          <p>Daily journal for catching your own bad judgment sooner.</p>
+          <span>iOS, Android</span>
+        </li>
+        <li class="project">
+          <a href="./projects/dissolve.html">dissolve</a>
+          <p>Five-minute guided sleep induction.</p>
+          <span>iOS</span>
+        </li>
+        <li class="project">
+          <a href="./projects/weatherexe.html">Weather.exe</a>
+          <p>Weather app with a Windows 95 interface.</p>
+          <span>iOS, Android</span>
+        </li>
+        <li class="project">
+          <a href="./projects/432hz-guitar-tuner.html">432 Hz Guitar Tuner</a>
+          <p>Chromatic tuner with 432 Hz, 440 Hz and scientific pitch.</p>
+          <span>iOS, Android</span>
+        </li>
+        <li class="project">
+          <a href="./projects/ayurveda-ai.html">Ayurveda AI</a>
+          <p>Wellness app with AI constitution analysis and recipes.</p>
+          <span>iOS, Android</span>
+        </li>
+        <li class="project">
+          <a href="./projects/bwk.html">BWK Breathwork</a>
+          <p>Guided breathwork with recorded audio.</p>
+          <span>iOS, Android</span>
+        </li>
+        <li class="project">
+          <a href="./projects/farmweather.html">FarmWeather</a>
+          <p>14-day agricultural forecast with 28 metrics.</p>
+          <span>iOS</span>
+        </li>
+        <li class="project">
+          <a href="./projects/ignite-sadhana.html">Ignite Sadhana</a>
+          <p>Guided breathwork featuring the Wim Hof Method.</p>
+          <span>iOS, Android</span>
+        </li>
+        <li class="project">
+          <a href="./projects/piquet-pro.html">Piquet Pro</a>
+          <p>16th-century French card game with an AI opponent.</p>
+          <span>iOS</span>
+        </li>
+        <li class="project">
+          <a href="./projects/sudoku-harmonic.html">Sudoku Harmonic</a>
+          <p>Sudoku in which each number plays a Solfeggio tone.</p>
+          <span>iOS, Android</span>
+        </li>
+        <li class="project">
+          <a href="./projects/the-well.html">The Well</a>
+          <p>Wellness video courses, built with Max Wellness.</p>
+          <span>iOS, Android</span>
+        </li>
+        <li class="project">
+          <a href="./projects/whalesong.html">WhaleSong</a>
+          <p>Whale recordings for meditation and sleep.</p>
+          <span>iOS, Android</span>
+        </li>
+        <li class="project">
+          <a href="./projects/wordlingo.html">Wordlingo</a>
+          <p>Word puzzle that teaches a language; 10 languages.</p>
+          <span>iOS, Android</span>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <section class="cta" id="contact">
+    <h2>Have a project in mind?</h2>
+    <p>Whether it's a defined scope, a rough idea or a question about what AI can do for your business, I'm happy to talk it through.</p>
+    <div class="actions">
+      <a href="mailto:rob@qimachine.com?subject=Project%20inquiry" class="button">Email me about a project</a>
+      <a href="tel:+17814607916">+1-781-460-7916</a>
     </div>
   </section>
 
-  <!-- STATS -->
-  <div style="max-width: var(--max-w); margin: 0 auto; padding: 0 var(--gutter);">
-    <div class="stats-row">
-      <div class="stat-item">
-        <div class="stat-num">10+</div>
-        <div class="stat-label">Years building software</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">iOS &amp; Android</div>
-        <div class="stat-label">Published on both stores</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">AI</div>
-        <div class="stat-label">Integrations &amp; consulting</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- WORK SECTION -->
-  <div id="work">
-
-    <div class="section-header">
-      <h2>Selected Projects</h2>
-      <a href="./projects/index.html" class="section-header-link">All projects &rarr;</a>
-    </div>
-
-    <!-- PROJECT GRID -->
-    <div class="projects-grid">
-
-      <!-- Weather.exe -->
-      <!-- <a href="./projects/weatherexe.html" class="project-card">
-        <div class="card-type type-app">App - iOS &amp; Android</div>
-        <div class="card-images">
-          <img src="./images/weatherexe/1.png" alt="Weather.exe screenshot 1" class="card-img">
-        </div>
-        <div class="card-body">
-          <div class="card-title">Weather.exe</div>
-          <p class="card-desc">A fully functional weather app wrapped in a faithful Windows 95 aesthetic. Global forecasts, retro look.</p>
-        </div>
-        <div class="card-tags">
-          <span class="tag">SwiftUI</span>
-          <span class="tag">Kotlin</span>
-          <span class="tag">Open-Meteo</span>
-        </div>
-        <div class="card-arrow">View project &rarr;</div>
-      </a> -->
-
-      <!-- Rodeo Swing Maine -->
-      <a href="./projects/rodeoswingmaine.html" class="project-card">
-        <div class="card-image-wrap">
-          <img src="./images/rodeoswingmaine/1.jpg" alt="Rodeo Swing Maine" class="card-img">
-        </div>
-        <div class="card-type type-client">Website</div>
-        <div class="card-body">
-          <div class="card-title">Rodeo Swing Maine</div>
-          <p class="card-desc">A fast, welcoming website for a weekly country swing dance night in Portland, ME. Built with local SEO and structured data to turn searches into new dancers.</p>
-        </div>
-        <div class="card-tags">
-          <span class="tag">HTML/CSS/JS</span>
-          <span class="tag">Schema.org</span>
-          <span class="tag">Local SEO</span>
-        </div>
-        <div class="card-arrow">View project &rarr;</div>
-      </a>
-
-      <!-- Invoice Automation -->
-      <a href="./projects/invoice-automation.html" class="project-card">
-        <div class="card-type type-client">Client engagement</div>
-        <div class="card-images-nophone">
-          <img src="./images/invoice-automation/1.png" alt="Invoice automation dashboard" class="card-img-nophone">
-        </div>
-        <div class="card-body">
-          <div class="card-title">Invoice Processing Automation</div>
-          <p class="card-desc">Replaced hours of manual invoice review with an AI-powered pipeline. 95% reduction in processing time for a property management firm.</p>
-        </div>
-        <div class="card-tags">
-          <span class="tag">n8n</span>
-          <span class="tag">Claude AI</span>
-          <span class="tag">OpenAI</span>
-        </div>
-        <div class="card-arrow">View project &rarr;</div>
-      </a>
-
-      <!-- AI Image Classifier -->
-      <a href="./projects/ai-image-classifier.html" class="project-card">
-        <div class="card-type type-client">Client engagement</div>
-        <div class="card-images-nophone">
-          <img src="./images/ai-classifier/1.png" alt="AI image classifier screenshot 1" class="card-img-nophone">
-        </div>
-        <div class="card-body">
-          <div class="card-title">AI Image Classification System</div>
-          <p class="card-desc">Serverless image analysis pipeline for a tech startup. Hundreds of images processed daily with 90%+ reduction in manual review.</p>
-        </div>
-        <div class="card-tags">
-          <span class="tag">Machine Learning</span>
-          <span class="tag">OpenAI Vision</span>
-        </div>
-        <div class="card-arrow">View project &rarr;</div>
-      </a>
-
-      <!-- 432 Hz Guitar Tuner -->
-      <a href="./projects/432hz-guitar-tuner.html" class="project-card">
-        <div class="card-type type-app">App - iOS</div>
-        <div class="card-images">
-          <img src="./images/432hz-guitar-tuner/1.png" alt="432 Hz Guitar Tuner screenshot 1" class="card-img">
-          <!-- <img src="./images/432hz-guitar-tuner/2.png" alt="432 Hz Guitar Tuner screenshot 2" class="card-img"> -->
-        </div>
-        <div class="card-body">
-          <div class="card-title">432 Hz Guitar Tuner</div>
-          <p class="card-desc">A precision chromatic tuner supporting 432 Hz, 440 Hz, and scientific pitch. For players who care about their tuning reference.</p>
-        </div>
-        <div class="card-tags">
-          <span class="tag">SwiftUI</span>
-          <span class="tag">Audio</span>
-        </div>
-        <div class="card-arrow">View project &rarr;</div>
-      </a>
-
-      <!-- Ayurveda AI -->
-      <a href="./projects/ayurveda-ai.html" class="project-card">
-        <div class="card-type type-app">App - iOS &amp; Android</div>
-        <div class="card-images">
-          <img src="./images/ayurveda-ai/2.png" alt="Ayurveda AI screenshot 1" class="card-img">
-          <!-- <img src="./images/ayurveda-ai/2.png" alt="Ayurveda AI screenshot 2" class="card-img"> -->
-        </div>
-        <div class="card-body">
-          <div class="card-title">Ayurveda AI</div>
-          <p class="card-desc">Ayurvedic wellness app with AI-powered constitution analysis and recipe generation. Automated content keeps it fresh.</p>
-        </div>
-        <div class="card-tags">
-          <span class="tag">SwiftUI</span>
-          <span class="tag">Kotlin</span>
-          <span class="tag">OpenAI</span>
-        </div>
-        <div class="card-arrow">View project &rarr;</div>
-      </a>
-
-      <!-- BWK Breathwork -->
-      <a href="./projects/bwk.html" class="project-card">
-        <div class="card-type type-app">App - iOS &amp; Android</div>
-        <div class="card-images">
-          <img src="./images/bwk/1.png" alt="BWK Breathwork screenshot 1" class="card-img">
-          <!-- <img src="./images/bwk/2.png" alt="BWK Breathwork screenshot 2" class="card-img"> -->
-        </div>
-        <div class="card-body">
-          <div class="card-title">BWK Breathwork</div>
-          <p class="card-desc">Heart-centered guided breathwork sessions with professionally recorded audio and intuitive UI.</p>
-        </div>
-        <div class="card-tags">
-          <span class="tag">SwiftUI</span>
-          <span class="tag">Kotlin</span>
-          <span class="tag">Audio</span>
-        </div>
-        <div class="card-arrow">View project &rarr;</div>
-      </a>
-
-    </div>
-  </div>
-
-  <!-- CONTACT -->
-  <section class="contact-section" id="contact">
-    <div class="contact-inner">
-      <div class="contact-left">
-        <h2>Let's talk about what you're building.</h2>
-        <p>
-          Whether you have a defined project, a rough idea, or just want to understand
-          what AI can actually do for your business - I'm happy to have a conversation about
-          it.
-        </p>
-      </div>
-      <div class="contact-right">
-        <a href="mailto:rob@qimachine.com" class="contact-item">
-          <span class="contact-item-label">Email</span>
-          <span class="contact-item-value">rob@qimachine.com</span>
-        </a>
-        <a href="tel:+17814607916" class="contact-item">
-          <span class="contact-item-label">Phone</span>
-          <span class="contact-item-value">+1-781-460-7916</span>
-        </a>
-        <div class="contact-item" style="cursor: default;">
-          <span class="contact-item-label">Location</span>
-          <span class="contact-item-value" style="color: var(--text-secondary); font-size: 15px;">Portland, Maine - available worldwide via Zoom</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
   <footer>
-    <div class="footer-inner">
-      <img src="./images/qi-machine-logo-icon-text-horizontal-low-resolution.png" alt="Qi Machine LLC" class="footer-logo">
-      <p class="footer-text">&copy; 2026 Qi Machine LLC. All rights reserved.</p>
-      <div class="footer-links">
-        <a href="mailto:rob@qimachine.com">Email</a>
-        <a href="tel:+17814607916">Phone</a>
-      </div>
-    </div>
+    <p><a href="mailto:rob@qimachine.com">rob@qimachine.com</a> &middot; Portland, Maine. Available worldwide via Zoom.</p>
+    <p><a href="https://apps.apple.com/us/developer/qi-machine-llc/id1249045808" target="_blank" rel="noopener">App Store</a> &middot; <a href="https://play.google.com/store/apps/developer?id=Qi+Machine+LLC" target="_blank" rel="noopener">Google Play</a></p>
+    <p>&copy; 2026 Qi Machine LLC</p>
   </footer>
+
+  </div>
 
   <script src="script.js"></script>
 </body>
